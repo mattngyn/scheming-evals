@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+.env
+documentation/
+figures/
+logs/
+notebooks/
+scans/
+**/post_sharing.py
+**/training/
